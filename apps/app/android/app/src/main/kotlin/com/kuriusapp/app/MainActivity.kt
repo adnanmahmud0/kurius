@@ -1,4 +1,4 @@
-package com.example.kurius
+package com.kuriusapp.app
 
 import io.flutter.embedding.android.FlutterActivity
 
