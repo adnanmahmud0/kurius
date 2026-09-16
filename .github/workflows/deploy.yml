@@ -252,7 +252,7 @@ jobs:
                 --non-interactive \
                 --agree-tos \
                 --keep-until-expiring \
-                --email ${{ secrets.EMAIL_USER }} || true
+                --email "${{ secrets.SUPER_ADMIN_EMAIL }}" || true
             fi
 
             mkdir -p /etc/nginx/sites-available /etc/nginx/sites-enabled

@@ -7,9 +7,9 @@
     "node": ">=20.x"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "analyze": "cross-env ANALYZE=true next build --webpack && open .next/analyze/nodejs.html",
     "clean": "rimraf .next",
     "format": "prettier --write .",
